@@ -1,0 +1,7 @@
+{
+  "r2_score": 0.996,
+  "mae_bdt": 197186.68,
+  "rmse_bdt": 227094.88,
+  "train_size": 400,
+  "test_size": 100
+}
